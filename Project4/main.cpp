@@ -76,4 +76,5 @@ int main() {
 		FinalFuel = 0;
 	}
 	std::cout << "В пункте B нужно заправить " << FinalFuel << " литров топилва";
+	return 0;
 }
